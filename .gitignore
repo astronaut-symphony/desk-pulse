@@ -1,0 +1,12 @@
+# LibreHardwareMonitor managed download
+lib/
+
+# User-specific config (saved LHM path, etc.)
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
